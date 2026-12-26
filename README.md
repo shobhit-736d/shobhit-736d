@@ -1,222 +1,115 @@
 
 <div align="center">
 
-# SHOBHIT YADAV
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1120,45:172554,100:4F46E5&text=SHOBHIT%20YADAV&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack&descAlignY=58&descSize=17&animation=fadeIn" />
 
-### Full Stack Developer | MERN Stack Developer
-
-Building modern web applications with clean code, thoughtful design and practical engineering.
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences;Full+Stack+Web+Developer;Turning+Ideas+Into+Scalable+Applications;Always+Learning.+Always+Building." alt="Typing SVG" />
+</a>
 
 <br/>
 
-<a href="https://shobhit-yadav-portfolio-736d.vercel.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
 <a href="https://github.com/shobhit-736d">
-  <img src="https://img.shields.io/badge/GITHUB-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://komarev.com/ghpvc/?username=shobhit-736d&label=PROFILE+VIEWS&color=4F46E5&style=for-the-badge" />
 </a>
-<a href="https://www.linkedin.com/in/shobhit-yadav-736d/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://github.com/shobhit-736d?tab=followers">
+  <img src="https://img.shields.io/github/followers/shobhit-736d?label=FOLLOWERS&style=for-the-badge&color=2563EB&labelColor=0B1120" />
 </a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:172554,100:312E81&height=3" width="100%"/>
 
 </div>
 
-## About Me
+---
 
-I'm a Full Stack Developer passionate about building useful, scalable and user-focused digital products.
+## 👨‍💻 About Me
 
-I enjoy transforming ideas into functional web applications, developing efficient backend systems and creating intuitive frontend experiences.
+Hi, I'm **Shobhit Yadav**, a Full Stack Developer passionate about building modern, scalable and user-focused web applications.
 
-- 💻 Full Stack Developer focused on the MERN ecosystem.
-- 🚀 Building real-world web applications and digital products.
-- 🎨 Interested in clean UI/UX and responsive web design.
-- ⚙️ Exploring backend architecture, APIs and database management.
-- 📈 Interested in SEO, web performance and optimization.
-- 🌱 Always learning, building and improving.
+- 🎓 BCA Graduate
+- 💻 Focused on Full Stack Development and MERN Stack.
+- 🚀 Building practical projects that solve real-world problems.
+- 🎨 Interested in clean UI/UX and performance optimization.
+- 🔍 Exploring backend architecture, databases and modern web technologies.
+- 📚 Constantly learning and improving my development skills.
+
+> "Great software is built with curiosity, consistency and attention to detail."
 
 ---
 
-## ⚡ Technical Skills & Expertise
+## 🛠️ Tech Stack & Skills
 
-<p align="center">
-  <i>Technologies and tools I use to build modern digital experiences.</i>
-</p>
+### 🎨 Frontend Development
 
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🎨 Frontend Development</h3>
-
-<p align="center">
+<p>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
 </p>
 
-</td>
-<td width="50%" valign="top">
+### ⚙️ Backend Development
 
-<h3 align="center">⚙️ Backend Development</h3>
-
-<p align="center">
+<p>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JWT_Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
 </p>
 
-</td>
-</tr>
+### 🗄️ Database & Storage
 
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🗄️ Database & Caching</h3>
-
-<p align="center">
+<p>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/BullMQ-EA580C?style=for-the-badge"/>
 </p>
 
-</td>
-<td width="50%" valign="top">
+### 🔧 Tools & Technologies
 
-<h3 align="center">🛠️ Tools & Technologies</h3>
-
-<p align="center">
+<p>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/BullMQ-C72C48?style=for-the-badge"/>
 </p>
 
-</td>
-</tr>
+### 🌐 CMS, E-commerce & SEO
 
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🛒 CMS & E-commerce</h3>
-
-<p align="center">
+<p>
 <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
 <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white"/>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">🚀 SEO & Performance</h3>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Technical_SEO-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/On--Page_SEO-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Core_Web_Vitals-16A34A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Performance_Optimization-EA580C?style=for-the-badge"/>
-</p>
-
-</td>
-</tr>
-</table>
-
-### Technology Overview
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,ts,tailwind,bootstrap,nodejs,express,mongodb,postgres,redis,docker,git,github,vite,wordpress,figma&perline=9"/>
+<img src="https://img.shields.io/badge/Technical_SEO-4285F4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Core_Web_Vitals-34A853?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Performance_Optimization-7C3AED?style=for-the-badge"/>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Project
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 🎓 SeekhSetu
-
-**Learning & Interview Preparation Platform**
-
-A platform designed to help students organize technical learning and interview preparation.
-
-- Modern React & TypeScript frontend.
-- Learning-focused experience.
-- Responsive interface.
+<div align="center">
 
 <a href="https://seekhsetu-h7j4.onrender.com/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=shobhit-736d&repo=SeekhSetu&theme=tokyonight&hide_border=true" />
 </a>
 
-<a href="https://github.com/shobhit-736d">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+</div>
 
-</td>
-<td width="50%" valign="top">
+### 🎓 SeekhSetu — Learn Today, Lead Tomorrow
 
-### 📰 RastraManthan
+A learning and interview preparation platform designed to help learners prepare for technical careers.
 
-**Bilingual News & Media Platform**
+- Modern frontend built with React and TypeScript.
+- Learning and interview preparation experience.
+- Responsive interface and structured learning experience.
 
-A digital news platform focused on Hindi and English news content.
-
-- Bilingual content experience.
-- News and editorial presentation.
-- Content management functionality.
-
-<a href="https://github.com/shobhit-736d">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💻 Online Code Editor
-
-**Browser-Based Code Editor**
-
-A web-based coding environment for writing and previewing frontend code.
-
-- HTML, CSS and JavaScript.
-- Live code preview.
-- Simple development interface.
-
-<a href="https://github.com/shobhit-736d">
-<img src="https://img.shields.io/badge/EXPLORE_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Personal Portfolio
-
-**Developer Portfolio Website**
-
-My personal website showcasing my skills, projects, experience and development journey.
-
-<a href="https://shobhit-yadav-portfolio-736d.vercel.app/">
-<img src="https://img.shields.io/badge/VISIT_PORTFOLIO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
+**Live Project:** [Visit SeekhSetu](https://seekhsetu-h7j4.onrender.com/)
 
 ---
 
@@ -224,13 +117,23 @@ My personal website showcasing my skills, projects, experience and development j
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shobhit-736d&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=shobhit-736d&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=60A5FA&icon_color=818CF8&text_color=CBD5E1&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shobhit-736d&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shobhit-736d&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=CBD5E1" />
 
-<br/><br/>
+<br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=shobhit-736d&hide_border=true&background=0D1117&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=8B949E"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=shobhit-736d&theme=tokyonight&hide_border=true&background=0B1120&ring=818CF8&fire=60A5FA&currStreakLabel=60A5FA" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shobhit-736d&bg_color=0B1120&color=93C5FD&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Graph" />
 
 </div>
 
@@ -238,35 +141,35 @@ My personal website showcasing my skills, projects, experience and development j
 
 ## 🤝 Let's Connect
 
-<p align="center">
-<a href="https://github.com/shobhit-736d">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<div align="center">
+
 <a href="https://www.linkedin.com/in/shobhit-yadav-736d/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://shobhit-yadav-portfolio-736d.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:shobhit736d@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-</p>
+<a href="https://shobhit-yadav-portfolio-736d.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Explore-4F46E5?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/shobhit-736d">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<p align="center">
-<a href="mailto:shobhit736d@gmail.com">shobhit736d@gmail.com</a>
-</p>
+<br/><br/>
+
+**Open to learning, collaboration and exciting development opportunities.**
+
+</div>
 
 ---
 
 <div align="center">
 
-### Building. Learning. Improving.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:4F46E5,50:172554,100:0B1120&section=footer"/>
 
-*Turning ideas into applications, one commit at a time.*
+**Thanks for visiting my profile!**
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:172554,100:312E81&height=3" width="100%"/>
+<sub>Designed & built with passion by Shobhit Yadav</sub>
 
 </div>
